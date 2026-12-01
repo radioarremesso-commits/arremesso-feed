@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-01T23:35:14",
+  "atualizado_em": "2026-12-01T23:35:18",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -32,6 +32,12 @@
       "titulo": "Amor Vagabundo",
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Alberto Indio  - Amor Vagabundo.mp3",
       "detetada_em": "2026-12-01T23:35:14"
+    },
+    {
+      "artista": "Ágata",
+      "titulo": "A Dança Do Amor",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Ágata  - A Dança Do Amor.mp3",
+      "detetada_em": "2026-12-01T23:35:18"
     }
   ]
 }
