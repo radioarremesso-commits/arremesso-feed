@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-02T18:36:44",
+  "atualizado_em": "2026-12-02T18:36:54",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -45,6 +45,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Papel Principal.mp3",
       "detetada_em": "2026-12-02T18:36:44",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Papel%20Principal.mp3"
+    },
+    {
+      "artista": "Adriana Marques",
+      "titulo": "Cada Dia Mais Tua",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adriana Marques - Cada Dia Mais Tua.mp3",
+      "detetada_em": "2026-12-02T18:36:54",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adriana%20Marques%20-%20Cada%20Dia%20Mais%20Tua.mp3"
     }
   ]
 }
