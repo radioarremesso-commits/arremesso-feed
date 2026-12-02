@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-02T18:37:11",
+  "atualizado_em": "2026-12-02T18:37:20",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -54,6 +54,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adriana Marques - Cada Dia Mais Tua.mp3",
       "detetada_em": "2026-12-02T18:36:54",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adriana%20Marques%20-%20Cada%20Dia%20Mais%20Tua.mp3"
+    },
+    {
+      "artista": "Joana",
+      "titulo": "Da-me o teu GPS",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Joana - Da-me o teu GPS.mp3",
+      "detetada_em": "2026-12-02T18:37:20",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Joana%20-%20Da-me%20o%20teu%20GPS.mp3"
     }
   ]
 }
