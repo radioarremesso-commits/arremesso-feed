@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-02T18:37:02",
+  "atualizado_em": "2026-12-02T18:37:11",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -32,7 +32,8 @@
       "artista": "Alberto Indio",
       "titulo": "Amor Vagabundo",
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Alberto Indio  - Amor Vagabundo.mp3",
-      "detetada_em": "2026-12-01T23:35:14"
+      "detetada_em": "2026-12-01T23:35:14",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Alberto%20Indio%20%20-%20Amor%20Vagabundo.mp3"
     },
     {
       "artista": "Ágata",
