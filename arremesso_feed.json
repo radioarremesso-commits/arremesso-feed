@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-01T23:35:18",
+  "atualizado_em": "2026-12-02T18:36:44",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -38,6 +38,13 @@
       "titulo": "A Dança Do Amor",
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Ágata  - A Dança Do Amor.mp3",
       "detetada_em": "2026-12-01T23:35:18"
+    },
+    {
+      "artista": "Adelaide Ferreira",
+      "titulo": "Papel Principal",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Papel Principal.mp3",
+      "detetada_em": "2026-12-02T18:36:44",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Papel%20Principal.mp3"
     }
   ]
 }
