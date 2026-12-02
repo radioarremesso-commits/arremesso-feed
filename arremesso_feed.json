@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-02T18:37:20",
+  "atualizado_em": "2026-12-02T18:37:27",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -61,6 +61,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Joana - Da-me o teu GPS.mp3",
       "detetada_em": "2026-12-02T18:37:20",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Joana%20-%20Da-me%20o%20teu%20GPS.mp3"
+    },
+    {
+      "artista": "Ágata",
+      "titulo": "A Dança Do Amor",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Ágata - A Dança Do Amor.mp3",
+      "detetada_em": "2026-12-02T18:37:27",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/%C3%81gata%20-%20A%20Dan%C3%A7a%20Do%20Amor.mp3"
     }
   ]
 }
