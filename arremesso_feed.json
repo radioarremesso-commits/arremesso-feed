@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-02T18:37:27",
+  "atualizado_em": "2026-12-02T21:39:50",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -68,6 +68,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Ágata - A Dança Do Amor.mp3",
       "detetada_em": "2026-12-02T18:37:27",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/%C3%81gata%20-%20A%20Dan%C3%A7a%20Do%20Amor.mp3"
+    },
+    {
+      "artista": "Adriana Lua",
+      "titulo": "O Movimento",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adriana Lua - O Movimento.mp3",
+      "detetada_em": "2026-12-02T21:39:50",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adriana%20Lua%20-%20O%20Movimento.mp3"
     }
   ]
 }
