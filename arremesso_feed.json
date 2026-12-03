@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:43:23",
+  "atualizado_em": "2026-12-03T21:43:35",
   "musicas": [
-    {
-      "artista": "Jessica e Bruna",
-      "titulo": "Confia",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Jessica e Bruna - Confia.mp3",
-      "detetada_em": "2026-12-03T21:19:05",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Jessica%20e%20Bruna%20-%20Confia.mp3"
-    },
     {
       "artista": "Nuno Aguiar",
       "titulo": "Escada Da Vida",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Agata - Ola Ola eu voltei.mp3",
       "detetada_em": "2026-12-03T21:43:19",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Agata%20-%20Ola%20Ola%20eu%20voltei.mp3"
+    },
+    {
+      "artista": "Cantadores do Alentejo",
+      "titulo": "Bubedeira",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Cantadores do Alentejo - Bubedeira.mp3",
+      "detetada_em": "2026-12-03T21:43:30",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Cantadores%20do%20Alentejo%20-%20Bubedeira.mp3"
     }
   ]
 }
