@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T19:23:15",
+  "atualizado_em": "2026-12-03T19:23:39",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -89,6 +89,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\jessica e bruna - Confia.wav",
       "detetada_em": "2026-12-03T19:23:15",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/jessica%20e%20bruna%20-%20Confia.wav"
+    },
+    {
+      "artista": "Nuno Aguiar",
+      "titulo": "Escada Da Vida",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Nuno Aguiar  - Escada Da Vida.wav",
+      "detetada_em": "2026-12-03T19:23:39",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Nuno%20Aguiar%20%20-%20Escada%20Da%20Vida.wav"
     }
   ]
 }
