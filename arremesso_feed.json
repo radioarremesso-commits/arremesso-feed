@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T22:53:36",
+  "atualizado_em": "2026-12-03T22:53:50",
   "musicas": [
-    {
-      "artista": "Agata",
-      "titulo": "Ola Ola eu voltei",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Agata - Ola Ola eu voltei.mp3",
-      "detetada_em": "2026-12-03T21:43:19",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Agata%20-%20Ola%20Ola%20eu%20voltei.mp3"
-    },
     {
       "artista": "Cantadores do Alentejo",
       "titulo": "Bubedeira",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Pedro Miguel - Tu choras agora e eu também.mp3",
       "detetada_em": "2026-12-03T22:53:30",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Pedro%20Miguel%20-%20Tu%20choras%20agora%20e%20eu%20tamb%C3%A9m.mp3"
+    },
+    {
+      "artista": "Toy",
+      "titulo": "Caminho longe eu cheguei",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Toy - Caminho longe eu cheguei.mp3",
+      "detetada_em": "2026-12-03T22:53:44",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Toy%20-%20Caminho%20longe%20eu%20cheguei.mp3"
     }
   ]
 }
