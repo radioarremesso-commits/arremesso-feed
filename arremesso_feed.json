@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T20:39:48",
+  "atualizado_em": "2026-12-03T21:19:08",
   "musicas": [
-    {
-      "artista": "Joana",
-      "titulo": "Da-me o teu GPS",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Joana - Da-me o teu GPS.mp3",
-      "detetada_em": "2026-12-02T18:37:20",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Joana%20-%20Da-me%20o%20teu%20GPS.mp3"
-    },
     {
       "artista": "Ágata",
       "titulo": "A Dança Do Amor",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Nuno Aguiar  - Escada Da Vida.wav",
       "detetada_em": "2026-12-03T19:23:39",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Nuno%20Aguiar%20%20-%20Escada%20Da%20Vida.wav"
+    },
+    {
+      "artista": "Jessica e Bruna",
+      "titulo": "Confia",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Jessica e Bruna - Confia.mp3",
+      "detetada_em": "2026-12-03T21:19:05",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Jessica%20e%20Bruna%20-%20Confia.mp3"
     }
   ]
 }
