@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:43:35",
+  "atualizado_em": "2026-12-03T21:43:48",
   "musicas": [
-    {
-      "artista": "Nuno Aguiar",
-      "titulo": "Escada Da Vida",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Nuno Aguiar - Escada Da Vida.mp3",
-      "detetada_em": "2026-12-03T21:19:21",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Nuno%20Aguiar%20-%20Escada%20Da%20Vida.mp3"
-    },
     {
       "artista": "Adelaide Ferreira",
       "titulo": "Amantes e Mortais",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Cantadores do Alentejo - Bubedeira.mp3",
       "detetada_em": "2026-12-03T21:43:30",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Cantadores%20do%20Alentejo%20-%20Bubedeira.mp3"
+    },
+    {
+      "artista": "Kazzio",
+      "titulo": "Safira",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Kazzio - Safira.mp3",
+      "detetada_em": "2026-12-03T21:43:44",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Kazzio%20-%20Safira.mp3"
     }
   ]
 }
