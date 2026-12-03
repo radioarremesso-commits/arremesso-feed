@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:19:08",
+  "atualizado_em": "2026-12-03T21:19:25",
   "musicas": [
-    {
-      "artista": "Ágata",
-      "titulo": "A Dança Do Amor",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Ágata - A Dança Do Amor.mp3",
-      "detetada_em": "2026-12-02T18:37:27",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/%C3%81gata%20-%20A%20Dan%C3%A7a%20Do%20Amor.mp3"
-    },
     {
       "artista": "Adriana Lua",
       "titulo": "O Movimento",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Jessica e Bruna - Confia.mp3",
       "detetada_em": "2026-12-03T21:19:05",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Jessica%20e%20Bruna%20-%20Confia.mp3"
+    },
+    {
+      "artista": "Nuno Aguiar",
+      "titulo": "Escada Da Vida",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Nuno Aguiar - Escada Da Vida.mp3",
+      "detetada_em": "2026-12-03T21:19:21",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Nuno%20Aguiar%20-%20Escada%20Da%20Vida.mp3"
     }
   ]
 }
