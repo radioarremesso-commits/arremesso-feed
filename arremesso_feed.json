@@ -1,7 +1,7 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-02T21:42:18",
+  "atualizado_em": "2026-12-03T19:23:15",
   "musicas": [
     {
       "artista": "Adelaide Ferreira",
@@ -82,6 +82,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\4 MENS - A dança do forrobodo.mp3",
       "detetada_em": "2026-12-02T21:42:18",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/4%20MENS%20-%20A%20dan%C3%A7a%20do%20forrobodo.mp3"
+    },
+    {
+      "artista": "jessica e bruna",
+      "titulo": "Confia",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\jessica e bruna - Confia.wav",
+      "detetada_em": "2026-12-03T19:23:15",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/jessica%20e%20bruna%20-%20Confia.wav"
     }
   ]
 }
