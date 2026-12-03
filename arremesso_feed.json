@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:43:10",
+  "atualizado_em": "2026-12-03T21:43:23",
   "musicas": [
-    {
-      "artista": "Nuno Aguiar",
-      "titulo": "Escada Da Vida",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Nuno Aguiar  - Escada Da Vida.wav",
-      "detetada_em": "2026-12-03T19:23:39",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Nuno%20Aguiar%20%20-%20Escada%20Da%20Vida.wav"
-    },
     {
       "artista": "Jessica e Bruna",
       "titulo": "Confia",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\4Mens - Será Que É Mulher.mp3",
       "detetada_em": "2026-12-03T21:43:05",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/4Mens%20-%20Ser%C3%A1%20Que%20%C3%89%20Mulher.mp3"
+    },
+    {
+      "artista": "Agata",
+      "titulo": "Ola Ola eu voltei",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Agata - Ola Ola eu voltei.mp3",
+      "detetada_em": "2026-12-03T21:43:19",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Agata%20-%20Ola%20Ola%20eu%20voltei.mp3"
     }
   ]
 }
