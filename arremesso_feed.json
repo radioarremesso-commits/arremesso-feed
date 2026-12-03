@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:19:31",
+  "atualizado_em": "2026-12-03T21:23:35",
   "musicas": [
-    {
-      "artista": "Adriana Lua",
-      "titulo": "O Movimento",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adriana Lua - O Movimento.mp3",
-      "detetada_em": "2026-12-02T21:39:50",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adriana%20Lua%20-%20O%20Movimento.mp3"
-    },
     {
       "artista": "4 MENS",
       "titulo": "A dança do forrobodo",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Nuno Aguiar - Escada Da Vida.mp3",
       "detetada_em": "2026-12-03T21:19:21",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Nuno%20Aguiar%20-%20Escada%20Da%20Vida.mp3"
+    },
+    {
+      "artista": "Adelaide Ferreira",
+      "titulo": "Amantes e Mortais",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Amantes e Mortais.mp3",
+      "detetada_em": "2026-12-03T21:23:31",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Amantes%20e%20Mortais.mp3"
     }
   ]
 }
