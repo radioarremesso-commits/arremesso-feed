@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:25:30",
+  "atualizado_em": "2026-12-03T21:43:10",
   "musicas": [
-    {
-      "artista": "jessica e bruna",
-      "titulo": "Confia",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\jessica e bruna - Confia.wav",
-      "detetada_em": "2026-12-03T19:23:15",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/jessica%20e%20bruna%20-%20Confia.wav"
-    },
     {
       "artista": "Nuno Aguiar",
       "titulo": "Escada Da Vida",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Dezembro Em Mim.mp3",
       "detetada_em": "2026-12-03T21:25:26",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Dezembro%20Em%20Mim.mp3"
+    },
+    {
+      "artista": "4Mens",
+      "titulo": "Será Que É Mulher",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\4Mens - Será Que É Mulher.mp3",
+      "detetada_em": "2026-12-03T21:43:05",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/4Mens%20-%20Ser%C3%A1%20Que%20%C3%89%20Mulher.mp3"
     }
   ]
 }
