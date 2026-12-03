@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:44:16",
+  "atualizado_em": "2026-12-03T22:53:21",
   "musicas": [
-    {
-      "artista": "Adelaide Ferreira",
-      "titulo": "Dezembro Em Mim",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Dezembro Em Mim.mp3",
-      "detetada_em": "2026-12-03T21:25:26",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Dezembro%20Em%20Mim.mp3"
-    },
     {
       "artista": "4Mens",
       "titulo": "Será Que É Mulher",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Sara Carreira - Leva-Me a Viajar.mp3",
       "detetada_em": "2026-12-03T21:43:56",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Sara%20Carreira%20-%20Leva-Me%20a%20Viajar.mp3"
+    },
+    {
+      "artista": "Paulo Oliv",
+      "titulo": "coragem",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Paulo Oliv - coragem.mp3",
+      "detetada_em": "2026-12-03T22:53:15",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Paulo%20Oliv%20-%20coragem.mp3"
     }
   ]
 }
