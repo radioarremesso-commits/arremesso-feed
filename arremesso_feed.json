@@ -1,60 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T19:23:39",
+  "atualizado_em": "2026-12-03T20:39:48",
   "musicas": [
-    {
-      "artista": "Adelaide Ferreira",
-      "titulo": "Papel Principal",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira -   Papel Principal.mp3",
-      "detetada_em": "2026-11-30T21:43:09"
-    },
-    {
-      "artista": "Adriana Marques",
-      "titulo": "Cada Dia Mais Tua",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adriana Marques  - Cada Dia Mais Tua.mp3",
-      "detetada_em": "2026-11-30T21:43:11"
-    },
-    {
-      "artista": "Afonsinhos do condado",
-      "titulo": "Leva-me Contigo",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Afonsinhos do condado - Leva-me Contigo.mp3",
-      "detetada_em": "2026-11-30T21:43:13",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Afonsinhos%20do%20condado%20-%20Leva-me%20Contigo.mp3"
-    },
-    {
-      "artista": "03. Joana",
-      "titulo": "D+í-me o reu GPS",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\03. Joana - D+í-me o reu GPS.mp3",
-      "detetada_em": "2026-11-30T21:43:50"
-    },
-    {
-      "artista": "Alberto Indio",
-      "titulo": "Amor Vagabundo",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Alberto Indio  - Amor Vagabundo.mp3",
-      "detetada_em": "2026-12-01T23:35:14",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Alberto%20Indio%20%20-%20Amor%20Vagabundo.mp3"
-    },
-    {
-      "artista": "Ágata",
-      "titulo": "A Dança Do Amor",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Ágata  - A Dança Do Amor.mp3",
-      "detetada_em": "2026-12-01T23:35:18"
-    },
-    {
-      "artista": "Adelaide Ferreira",
-      "titulo": "Papel Principal",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Papel Principal.mp3",
-      "detetada_em": "2026-12-02T18:36:44",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Papel%20Principal.mp3"
-    },
-    {
-      "artista": "Adriana Marques",
-      "titulo": "Cada Dia Mais Tua",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adriana Marques - Cada Dia Mais Tua.mp3",
-      "detetada_em": "2026-12-02T18:36:54",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adriana%20Marques%20-%20Cada%20Dia%20Mais%20Tua.mp3"
-    },
     {
       "artista": "Joana",
       "titulo": "Da-me o teu GPS",
