@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T22:53:21",
+  "atualizado_em": "2026-12-03T22:53:36",
   "musicas": [
-    {
-      "artista": "4Mens",
-      "titulo": "Será Que É Mulher",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\4Mens - Será Que É Mulher.mp3",
-      "detetada_em": "2026-12-03T21:43:05",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/4Mens%20-%20Ser%C3%A1%20Que%20%C3%89%20Mulher.mp3"
-    },
     {
       "artista": "Agata",
       "titulo": "Ola Ola eu voltei",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Paulo Oliv - coragem.mp3",
       "detetada_em": "2026-12-03T22:53:15",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Paulo%20Oliv%20-%20coragem.mp3"
+    },
+    {
+      "artista": "Pedro Miguel",
+      "titulo": "Tu choras agora e eu também",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Pedro Miguel - Tu choras agora e eu também.mp3",
+      "detetada_em": "2026-12-03T22:53:30",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Pedro%20Miguel%20-%20Tu%20choras%20agora%20e%20eu%20tamb%C3%A9m.mp3"
     }
   ]
 }
