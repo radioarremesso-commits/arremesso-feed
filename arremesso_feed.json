@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T22:54:05",
+  "atualizado_em": "2026-12-03T22:56:32",
   "musicas": [
-    {
-      "artista": "Cantadores do Alentejo",
-      "titulo": "Bubedeira",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Cantadores do Alentejo - Bubedeira.mp3",
-      "detetada_em": "2026-12-03T21:43:30",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Cantadores%20do%20Alentejo%20-%20Bubedeira.mp3"
-    },
     {
       "artista": "Kazzio",
       "titulo": "Safira",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Toy - Caminho longe eu cheguei.mp3",
       "detetada_em": "2026-12-03T22:53:44",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Toy%20-%20Caminho%20longe%20eu%20cheguei.mp3"
+    },
+    {
+      "artista": "Henrique e Miguel",
+      "titulo": "É sexta feira",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Henrique e Miguel - É sexta feira.mp3",
+      "detetada_em": "2026-12-03T22:56:25",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Henrique%20e%20Miguel%20-%20%C3%89%20sexta%20feira.mp3"
     }
   ]
 }
