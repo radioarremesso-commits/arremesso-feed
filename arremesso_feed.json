@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:23:35",
+  "atualizado_em": "2026-12-03T21:25:30",
   "musicas": [
-    {
-      "artista": "4 MENS",
-      "titulo": "A dança do forrobodo",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\4 MENS - A dança do forrobodo.mp3",
-      "detetada_em": "2026-12-02T21:42:18",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/4%20MENS%20-%20A%20dan%C3%A7a%20do%20forrobodo.mp3"
-    },
     {
       "artista": "jessica e bruna",
       "titulo": "Confia",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Amantes e Mortais.mp3",
       "detetada_em": "2026-12-03T21:23:31",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Amantes%20e%20Mortais.mp3"
+    },
+    {
+      "artista": "Adelaide Ferreira",
+      "titulo": "Dezembro Em Mim",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Dezembro Em Mim.mp3",
+      "detetada_em": "2026-12-03T21:25:26",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Dezembro%20Em%20Mim.mp3"
     }
   ]
 }
