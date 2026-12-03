@@ -1,15 +1,8 @@
 {
   "radio": "Arremesso",
   "secção": "Estreias Musicais",
-  "atualizado_em": "2026-12-03T21:43:48",
+  "atualizado_em": "2026-12-03T21:44:01",
   "musicas": [
-    {
-      "artista": "Adelaide Ferreira",
-      "titulo": "Amantes e Mortais",
-      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Adelaide Ferreira - Amantes e Mortais.mp3",
-      "detetada_em": "2026-12-03T21:23:31",
-      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Adelaide%20Ferreira%20-%20Amantes%20e%20Mortais.mp3"
-    },
     {
       "artista": "Adelaide Ferreira",
       "titulo": "Dezembro Em Mim",
@@ -44,6 +37,13 @@
       "ficheiro": "D:\\ESTREIAS MUSICAIS\\Kazzio - Safira.mp3",
       "detetada_em": "2026-12-03T21:43:44",
       "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Kazzio%20-%20Safira.mp3"
+    },
+    {
+      "artista": "Sara Carreira",
+      "titulo": "Leva-Me a Viajar",
+      "ficheiro": "D:\\ESTREIAS MUSICAIS\\Sara Carreira - Leva-Me a Viajar.mp3",
+      "detetada_em": "2026-12-03T21:43:56",
+      "url": "https://raw.githubusercontent.com/radioarremesso-commits/arremesso-feed/main/musicas/Sara%20Carreira%20-%20Leva-Me%20a%20Viajar.mp3"
     }
   ]
 }
